@@ -210,13 +210,3 @@ dotnet test
 Tests are in the `StudentManagement.Tests` project using NUnit and Moq.
 
 ---
-
-## Docker
-
-To run with Docker Compose (includes SQL Server):
-
-```bash
-docker-compose up --build
-```
-
-> Make sure to run migrations after the containers are up.
